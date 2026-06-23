@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+
+# Conda
+.env
+venv/
+.conda/
+
+# Models
+*.bin
+*.safetensors
+
+# HuggingFace cache
+.cache/
+huggingface/
+
+# Outputs
+outputs/
+
+# Datasets
+datasets/
+
+# Embeddings
+*.npy
+
+# Logs
+*.log
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+datasets/
+outputs/
+logs/
+tvsum_unpack/
+
+*.tar
+*.zip
+*.pth
+*.npy
+*.h5
+
+__pycache__/
+.vscode/

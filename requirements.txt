@@ -1,0 +1,16 @@
+torch==2.1.2
+torchvision==0.16.2
+transformers==4.37.0
+accelerate==0.26.1
+bitsandbytes==0.42.0
+sentencepiece==0.1.99
+protobuf==3.20.3
+h5py==3.10.0
+scipy==1.12.0
+numpy==1.26.3
+opencv-python==4.9.0.80
+Pillow==10.2.0
+tqdm==4.66.2
+pyyaml==6.0.1
+scikit-learn==1.4.0
+matplotlib==3.8.2
